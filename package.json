@@ -19,7 +19,10 @@
     "body-parser": "^2.2.1",
     "dotenv": "^17.2.3",
     "express": "^5.2.1",
+    "express-fileupload": "^1.5.2",
+    "firebase-admin": "^13.6.0",
     "mongodb": "^7.0.0",
-    "mongoose": "^9.0.2"
+    "mongoose": "^9.0.2",
+    "uuid": "^13.0.0"
   }
 }
